@@ -1,0 +1,23 @@
+//package br.com.fiapride.model;
+
+//A Classe define a estrutura. Ela não é o passageiro real, é apenas o modelo.
+//public class Passageiro {
+	// Atributos (Características)
+	//public String nome;
+	//public double saldo;
+	// Nota: Por enquanto usamos 'public' para facilitar o aprendizado.
+	// Nas próximas aulas, aprenderemos a proteger esses dados.
+	//}
+
+// Dentro do main...// Fabriquei a primeira (Instância 1)
+violao meuViolao = new Violao();
+meuviolao.somEmDb = 10.0;
+meuViolao.cor = "Amarelo";
+meuViolao.material = "Madeira";
+// Fabriquei a segunda (Instância 2)
+Violao violaoDoJorge = new Violao();
+meuviolao.somEmDb = 15.0;
+meuViolao.cor = "Laranja";
+meuViolao.material = "Cano PVC";
+System.out.println("Meu violão é: " + meuviolao.cor);
+System.out.println("O do Jorge é: " + violaoDoJorge.cor);
